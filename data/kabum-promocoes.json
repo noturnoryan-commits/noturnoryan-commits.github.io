@@ -1,33 +1,9 @@
 {
   "loja": "KaBuM!",
   "fonte": "Awin Promotions API",
-  "atualizado": "2026-11-27T19:25:46.902Z",
-  "total": 34,
+  "atualizado": "2026-11-29T18:39:11.833Z",
+  "total": 32,
   "promocoes": [
-    {
-      "id": 4189330,
-      "tipo": "promocao",
-      "titulo": "Black das Blacks - Ofertas de Black Friday KaBuM!",
-      "descricao": "Black das Blacks - Ofertas de Black Friday KaBuM!",
-      "regras": ".",
-      "inicio": "2026-11-25T03:00:00+00:00",
-      "fim": "2026-11-29T02:59:59+00:00",
-      "cupom": null,
-      "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fofertas%2Fblackfriday"
-    },
-    {
-      "id": 4167260,
-      "tipo": "cupom",
-      "titulo": "Desconto de R$ 50 na compra do Kit Starlink Mini x Antena Roteador Internet via Satélite Wi‑Fi 5 Branca.",
-      "descricao": "Desconto de R$ 50 na compra do Kit Starlink Mini x Antena Roteador Internet via Satélite Wi‑Fi 5 Branca.",
-      "regras": ".",
-      "inicio": "2026-11-09T03:00:00+00:00",
-      "fim": "2026-11-29T15:00:00+00:00",
-      "cupom": "ANTENA50",
-      "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1074997%2Fkit-starlink-mini-x-antena-roteador-internet-via-satelite-wi-fi-5-branca-02535308-501"
-    },
     {
       "id": 4189445,
       "tipo": "cupom",
