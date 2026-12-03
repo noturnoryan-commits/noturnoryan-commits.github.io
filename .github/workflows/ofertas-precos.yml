@@ -1,0 +1,32 @@
+# TechAprovado — preço atual e desconto dos produtos do site na KaBuM (feed Awin) e na Shopee (API). Rodar na mão.
+name: Preços para ofertas (KaBuM e Shopee)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ofertas-precos
+  cancel-in-progress: false
+jobs:
+  precos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Ler preços
+        env:
+          AWIN_KABUM_FEED_URL: ${{ secrets.AWIN_KABUM_FEED_URL }}
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID || secrets.SHOPEE_API_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+        run: node scripts/ofertas-precos.mjs
+      - name: Salvar no repositório
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "techaprovado-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/ofertas-candidatos.json
+            git commit -m "Preços para ofertas (KaBuM e Shopee)"
+            git pull --rebase origin main && git push
+          fi
