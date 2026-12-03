@@ -1,8 +1,8 @@
 {
   "loja": "KaBuM!",
   "fonte": "Awin Promotions API",
-  "atualizado": "2026-12-02T07:52:15.502Z",
-  "total": 8,
+  "atualizado": "2026-12-03T12:30:30.873Z",
+  "total": 9,
   "promocoes": [
     {
       "id": 4193474,
@@ -15,6 +15,18 @@
       "cupom": "100NOPS5",
       "exclusivo": false,
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F939943%2Fconsole-playstation-5-slim-digital-ssd-825gb-4k-uhd-120hz-ray-tracing-controle-dualsense-e-2-jogos-bivolt-branco"
+    },
+    {
+      "id": 4196345,
+      "tipo": "promocao",
+      "titulo": "Campanha 12 do 12 - Ofertas Especiais",
+      "descricao": "Campanha 12 do 12 - Ofertas Especiais",
+      "regras": ".",
+      "inicio": "2026-12-02T03:00:00+00:00",
+      "fim": "2026-12-08T02:59:59+00:00",
+      "cupom": null,
+      "exclusivo": false,
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fofertas%2F12do12"
     },
     {
       "id": 3443027,
