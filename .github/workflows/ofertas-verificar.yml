@@ -1,0 +1,31 @@
+# TechAprovado — confere preço, foto e link de afiliado de itens escolhidos para as ofertas (Shopee pela API, KaBuM pelo feed Awin). Rodar na mão.
+name: Conferir ofertas (Shopee e KaBuM)
+on:
+  workflow_dispatch:
+    inputs:
+      shopee:
+        description: 'Itens da Shopee: shopId:itemId separados por vírgula'
+        required: false
+        default: ''
+      kabum:
+        description: 'Ids de produto da KaBuM separados por vírgula'
+        required: false
+        default: ''
+permissions:
+  contents: read
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Conferir
+        env:
+          SHOPEE_ITENS: ${{ inputs.shopee }}
+          KABUM_IDS: ${{ inputs.kabum }}
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID || secrets.SHOPEE_API_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+          AWIN_KABUM_FEED_URL: ${{ secrets.AWIN_KABUM_FEED_URL }}
+        run: node scripts/ofertas-verificar.mjs
