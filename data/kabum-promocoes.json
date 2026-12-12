@@ -1,44 +1,56 @@
 {
   "loja": "KaBuM!",
   "fonte": "Awin Promotions API",
-  "atualizado": "2026-12-11T03:17:49.146Z",
-  "total": 14,
+  "atualizado": "2026-12-12T03:13:25.426Z",
+  "total": 18,
   "promocoes": [
     {
-      "id": 4205137,
+      "id": 4206618,
       "tipo": "cupom",
-      "titulo": "6% OFF em produtos selecionados com o cupom RECEBA",
-      "descricao": "6% OFF em produtos selecionados com o cupom RECEBA",
-      "regras": ".",
-      "inicio": "2026-12-10T03:00:00+00:00",
-      "fim": "2026-12-11T12:59:59+00:00",
-      "cupom": "RECEBA",
+      "titulo": "7% OFF em itens selecionados usando o cupom MAGALUKBM aproveite a oferta especial por tempo limitado",
+      "descricao": "7% OFF em itens selecionados usando o cupom MAGALUKBM aproveite a oferta especial por tempo limitado",
+      "regras": "..",
+      "inicio": "2026-12-11T03:00:00+00:00",
+      "fim": "2026-12-14T02:59:00+00:00",
+      "cupom": "MAGALUKBM",
       "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FRECEBA"
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FMAGALUKBM"
     },
     {
-      "id": 4205135,
+      "id": 4206617,
       "tipo": "cupom",
-      "titulo": "12% OFF em produtos Arno selecionados com o cupom ARNOPRECINHO",
-      "descricao": "12% OFF em produtos Arno selecionados com o cupom ARNOPRECINHO",
-      "regras": ".",
-      "inicio": "2026-12-10T03:00:00+00:00",
-      "fim": "2026-12-11T13:00:00+00:00",
-      "cupom": "ARNOPRECINHO",
+      "titulo": "12% OFF no notebook Acer Aspire Go 15 usando o cupom ACER12DO12 aproveite o desconto especial por tempo limitado",
+      "descricao": "12% OFF no notebook Acer Aspire Go 15 usando o cupom ACER12DO12 aproveite o desconto especial por tempo limitado",
+      "regras": "..",
+      "inicio": "2026-12-11T03:00:00+00:00",
+      "fim": "2026-12-14T13:00:00+00:00",
+      "cupom": "ACER12DO12",
       "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FARNOPRECINHO"
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1075027%2Fnotebook-acer-aspire-go-15-ag15-71p-53d9-intel-core-5-16gb-ram-ssd-512gb-intel-uhd-156-fhd-linux-cinza-nxjh6al001"
     },
     {
-      "id": 4205126,
+      "id": 4206616,
       "tipo": "cupom",
-      "titulo": "5% OFF em smartphones selecionados com o cupom SMART5OFF",
-      "descricao": "5% OFF em smartphones selecionados com o cupom SMART5OFF",
-      "regras": ".",
-      "inicio": "2026-12-10T03:00:00+00:00",
-      "fim": "2026-12-11T15:00:00+00:00",
-      "cupom": "SMART5OFF",
+      "titulo": "10% OFF no notebook gamer Acer Nitro V15 usando o cupom GAMEACER10 aproveite o desconto especial por tempo limitado",
+      "descricao": "10% OFF no notebook gamer Acer Nitro V15 usando o cupom GAMEACER10 aproveite o desconto especial por tempo limitado",
+      "regras": "..",
+      "inicio": "2026-12-11T03:00:00+00:00",
+      "fim": "2026-12-14T13:00:00+00:00",
+      "cupom": "GAMEACER10",
       "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FSMART5OFF"
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1066357%2Fnotebook-gamer-acer-nitro-v15-anv15-52-57mc-intel-core-i5-13420h-8gb-ram-ssd-512gb-15-6-fhd-rtx-4050-linux-preto-nh-u1tal-004"
+    },
+    {
+      "id": 4206614,
+      "tipo": "cupom",
+      "titulo": "10% OFF em itens selecionados usando o cupom 10ZINHO aproveite a oferta especial por tempo limitado",
+      "descricao": "10% OFF em itens selecionados usando o cupom 10ZINHO aproveite a oferta especial por tempo limitado",
+      "regras": "..",
+      "inicio": "2026-12-11T03:00:00+00:00",
+      "fim": "2026-12-14T13:00:00+00:00",
+      "cupom": "10ZINHO",
+      "exclusivo": false,
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2F10ZINHO"
     },
     {
       "id": 4205134,
@@ -51,6 +63,30 @@
       "cupom": "HEAD7",
       "exclusivo": false,
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FHEAD7"
+    },
+    {
+      "id": 4206619,
+      "tipo": "cupom",
+      "titulo": "12% OFF em itens selecionados usando o cupom 12DO12 aproveite a oferta especial por tempo limitado",
+      "descricao": "12% OFF em itens selecionados usando o cupom 12DO12 aproveite a oferta especial por tempo limitado",
+      "regras": "..",
+      "inicio": "2026-12-11T03:00:00+00:00",
+      "fim": "2026-12-14T15:00:00+00:00",
+      "cupom": "12DO12",
+      "exclusivo": false,
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2F12DO12"
+    },
+    {
+      "id": 4206620,
+      "tipo": "cupom",
+      "titulo": "R$ 44.44 OFF em robôs aspiradores selecionados usando o cupom ROBOZINHOTOP aproveite a oferta especial por tempo limitado",
+      "descricao": "R$ 44.44 OFF em robôs aspiradores selecionados usando o cupom ROBOZINHOTOP aproveite a oferta especial por tempo limitado",
+      "regras": "..",
+      "inicio": "2026-12-11T03:00:00+00:00",
+      "fim": "2026-12-15T02:59:00+00:00",
+      "cupom": "ROBOZINHOTOP",
+      "exclusivo": false,
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FROBOZINHOTOP"
     },
     {
       "id": 4205434,
@@ -75,6 +111,18 @@
       "cupom": "GARENTEOSEU",
       "exclusivo": false,
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F934759%2Fconsole-sony-playstation-5-com-leitor-de-discos-ssd-1tb-controle-sem-fio-dualsense-2-jogos"
+    },
+    {
+      "id": 4206621,
+      "tipo": "cupom",
+      "titulo": "20% OFF em produtos da campanha Casa Tech usando o cupom CASATECH20 aproveite a oferta especial por tempo limitado",
+      "descricao": "20% OFF em produtos da campanha Casa Tech usando o cupom CASATECH20 aproveite a oferta especial por tempo limitado",
+      "regras": "..",
+      "inicio": "2026-12-11T03:00:00+00:00",
+      "fim": "2026-12-18T13:00:00+00:00",
+      "cupom": "CASATECH20",
+      "exclusivo": false,
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCASATECH20"
     },
     {
       "id": 4205131,
