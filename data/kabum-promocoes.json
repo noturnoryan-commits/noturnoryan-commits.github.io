@@ -1,33 +1,9 @@
 {
   "loja": "KaBuM!",
   "fonte": "Awin Promotions API",
-  "atualizado": "2026-12-16T04:43:12.667Z",
+  "atualizado": "2026-12-16T19:52:55.551Z",
   "total": 26,
   "promocoes": [
-    {
-      "id": 4209998,
-      "tipo": "cupom",
-      "titulo": "40% OFF em produtos selecionados com o cupom CUPOMZASSO",
-      "descricao": "40% OFF em produtos selecionados com o cupom CUPOMZASSO",
-      "regras": "..",
-      "inicio": "2026-12-15T03:00:00+00:00",
-      "fim": "2026-12-16T13:00:00+00:00",
-      "cupom": "CUPOMZASSO",
-      "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCUPOMZASSO"
-    },
-    {
-      "id": 4209995,
-      "tipo": "cupom",
-      "titulo": "15% OFF em produtos selecionados com o cupom MIMO15",
-      "descricao": "15% OFF em produtos selecionados com o cupom MIMO15",
-      "regras": "..",
-      "inicio": "2026-12-15T03:00:00+00:00",
-      "fim": "2026-12-16T14:59:00+00:00",
-      "cupom": "MIMO15",
-      "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FMIMO15"
-    },
     {
       "id": 4210008,
       "tipo": "cupom",
@@ -39,6 +15,18 @@
       "cupom": "PLAY100",
       "exclusivo": false,
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F953110%2Fconsole-playstation-5-slim-sony-1tb-midia-fisica-cfi-2114a"
+    },
+    {
+      "id": 4211613,
+      "tipo": "cupom",
+      "titulo": "10% OFF em itens selecionados usando o cupom FLASHDENATAL aproveite a oferta relâmpago de Natal válida somente hoje",
+      "descricao": "10% OFF em itens selecionados usando o cupom FLASHDENATAL aproveite a oferta relâmpago de Natal válida somente hoje",
+      "regras": "..",
+      "inicio": "2026-12-16T03:00:00+00:00",
+      "fim": "2026-12-17T02:59:00+00:00",
+      "cupom": "FLASHDENATAL",
+      "exclusivo": false,
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FFLASHDENATAL"
     },
     {
       "id": 4209921,
@@ -159,6 +147,18 @@
       "cupom": "MAGAPLAY",
       "exclusivo": false,
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1008206%2Fheadset-sem-fio-pulse-el"
+    },
+    {
+      "id": 4211615,
+      "tipo": "cupom",
+      "titulo": "10% OFF no notebook Lenovo IdeaPad Slim 3 Ryzen 7 8840HS com 8GB RAM e SSD 512GB usando o cupom LENOVO10 aproveite a oferta especial por tempo limitado",
+      "descricao": "10% OFF no notebook Lenovo IdeaPad Slim 3 Ryzen 7 8840HS com 8GB RAM e SSD 512GB usando o cupom LENOVO10 aproveite a oferta especial por tempo limitado",
+      "regras": "..",
+      "inicio": "2026-12-16T03:00:00+00:00",
+      "fim": "2026-12-21T13:00:00+00:00",
+      "cupom": "LENOVO10",
+      "exclusivo": false,
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1069770%2Fnotebook-lenovo-ideapad-slim-3-amd-ryzen-7-8840hs-8gb-ram-amd-radeon-780m-ssd-512gb-153-fhd-windows-11-cinza-83ty000sbo"
     },
     {
       "id": 4210011,
