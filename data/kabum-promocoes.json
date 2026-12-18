@@ -1,33 +1,9 @@
 {
   "loja": "KaBuM!",
   "fonte": "Awin Promotions API",
-  "atualizado": "2026-12-17T16:27:24.903Z",
-  "total": 24,
+  "atualizado": "2026-12-18T16:10:17.025Z",
+  "total": 28,
   "promocoes": [
-    {
-      "id": 4209921,
-      "tipo": "cupom",
-      "titulo": "5% OFF em produtos selecionados com o cupom MAGA5OFF",
-      "descricao": "5% OFF em produtos selecionados com o cupom MAGA5OFF",
-      "regras": "..",
-      "inicio": "2026-12-15T03:00:00+00:00",
-      "fim": "2026-12-17T18:00:00+00:00",
-      "cupom": "MAGA5OFF",
-      "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FMAGA5OFF"
-    },
-    {
-      "id": 4206621,
-      "tipo": "cupom",
-      "titulo": "20% OFF em produtos da campanha Casa Tech usando o cupom CASATECH20 aproveite a oferta especial por tempo limitado",
-      "descricao": "20% OFF em produtos da campanha Casa Tech usando o cupom CASATECH20 aproveite a oferta especial por tempo limitado",
-      "regras": "..",
-      "inicio": "2026-12-11T03:00:00+00:00",
-      "fim": "2026-12-18T13:00:00+00:00",
-      "cupom": "CASATECH20",
-      "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCASATECH20"
-    },
     {
       "id": 4210009,
       "tipo": "cupom",
@@ -125,6 +101,18 @@
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1008206%2Fheadset-sem-fio-pulse-el"
     },
     {
+      "id": 4212929,
+      "tipo": "cupom",
+      "titulo": "15% OFF em produtos selecionados com o cupom FRIOZINHO",
+      "descricao": "15% OFF em produtos selecionados com o cupom FRIOZINHO",
+      "regras": "..",
+      "inicio": "2026-12-17T03:00:00+00:00",
+      "fim": "2026-12-21T12:00:00+00:00",
+      "cupom": "FRIOZINHO",
+      "exclusivo": false,
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FFRIOZINHO"
+    },
+    {
       "id": 4211615,
       "tipo": "cupom",
       "titulo": "10% OFF no notebook Lenovo IdeaPad Slim 3 Ryzen 7 8840HS com 8GB RAM e SSD 512GB usando o cupom LENOVO10 aproveite a oferta especial por tempo limitado",
@@ -147,6 +135,42 @@
       "cupom": "EDIFIER8",
       "exclusivo": false,
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FEDIFIER8"
+    },
+    {
+      "id": 4212933,
+      "tipo": "cupom",
+      "titulo": "5% OFF em produtos selecionados com o cupom AJAZZ5",
+      "descricao": "5% OFF em produtos selecionados com o cupom AJAZZ5",
+      "regras": "..",
+      "inicio": "2026-12-17T03:00:00+00:00",
+      "fim": "2026-12-24T13:00:00+00:00",
+      "cupom": "AJAZZ5",
+      "exclusivo": false,
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FAJAZZ5"
+    },
+    {
+      "id": 4214198,
+      "tipo": "cupom",
+      "titulo": "8% OFF em produtos Edifier selecionados usando o cupom EDIFIER8OFF aproveite a oferta especial por tempo limitado",
+      "descricao": "8% OFF em produtos Edifier selecionados usando o cupom EDIFIER8OFF aproveite a oferta especial por tempo limitado",
+      "regras": "..",
+      "inicio": "2026-12-18T03:00:00+00:00",
+      "fim": "2026-12-25T13:00:00+00:00",
+      "cupom": "EDIFIER8OFF",
+      "exclusivo": false,
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FEDIFIER8OFF"
+    },
+    {
+      "id": 4214201,
+      "tipo": "cupom",
+      "titulo": "10% OFF em produtos Elgato selecionados usando o cupom ELGATO10 aproveite a oferta especial por tempo limitado",
+      "descricao": "10% OFF em produtos Elgato selecionados usando o cupom ELGATO10 aproveite a oferta especial por tempo limitado",
+      "regras": "..",
+      "inicio": "2026-12-18T03:00:00+00:00",
+      "fim": "2026-12-26T02:59:00+00:00",
+      "cupom": "ELGATO10",
+      "exclusivo": false,
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FELGATO10"
     },
     {
       "id": 4205131,
@@ -185,6 +209,18 @@
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCONEC10"
     },
     {
+      "id": 4214203,
+      "tipo": "cupom",
+      "titulo": "10% OFF em itens selecionados usando o cupom CONFORTO10 aproveite a oferta especial por tempo limitado",
+      "descricao": "10% OFF em itens selecionados usando o cupom CONFORTO10 aproveite a oferta especial por tempo limitado",
+      "regras": "..",
+      "inicio": "2026-12-18T03:00:00+00:00",
+      "fim": "2027-01-01T02:59:00+00:00",
+      "cupom": "CONFORTO10",
+      "exclusivo": false,
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCONFORTO10"
+    },
+    {
       "id": 4209911,
       "tipo": "cupom",
       "titulo": "10% OFF em periféricos selecionados com o cupom PERI10",
@@ -207,6 +243,18 @@
       "cupom": "JBL25OFF",
       "exclusivo": false,
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FJBL25OFF"
+    },
+    {
+      "id": 4214199,
+      "tipo": "cupom",
+      "titulo": "10% OFF em produtos HyperX selecionados usando o cupom HYPERX10 aproveite a oferta especial por tempo limitado",
+      "descricao": "10% OFF em produtos HyperX selecionados usando o cupom HYPERX10 aproveite a oferta especial por tempo limitado",
+      "regras": "..",
+      "inicio": "2026-12-18T03:00:00+00:00",
+      "fim": "2027-01-04T13:00:00+00:00",
+      "cupom": "HYPERX10",
+      "exclusivo": false,
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCP1HYPERX10"
     },
     {
       "id": 3443027,
