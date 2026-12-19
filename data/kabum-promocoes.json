@@ -1,69 +1,9 @@
 {
   "loja": "KaBuM!",
   "fonte": "Awin Promotions API",
-  "atualizado": "2026-12-18T16:10:17.025Z",
-  "total": 28,
+  "atualizado": "2026-12-19T15:26:51.588Z",
+  "total": 23,
   "promocoes": [
-    {
-      "id": 4210009,
-      "tipo": "cupom",
-      "titulo": "5% OFF em TVs selecionadas com o cupom TVMAGALU",
-      "descricao": "5% OFF em TVs selecionadas com o cupom TVMAGALU",
-      "regras": "..",
-      "inicio": "2026-12-15T03:00:00+00:00",
-      "fim": "2026-12-19T02:59:00+00:00",
-      "cupom": "TVMAGALU",
-      "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FTVMAGALU"
-    },
-    {
-      "id": 4209925,
-      "tipo": "cupom",
-      "titulo": "5% OFF em produtos selecionados com o cupom PRESENTE",
-      "descricao": "5% OFF em produtos selecionados com o cupom PRESENTE",
-      "regras": "..",
-      "inicio": "2026-12-15T03:00:00+00:00",
-      "fim": "2026-12-19T02:59:59+00:00",
-      "cupom": "PRESENTE",
-      "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FPRESENTE"
-    },
-    {
-      "id": 4209917,
-      "tipo": "cupom",
-      "titulo": "12% OFF em produtos Intel com o cupom INTELNOEL",
-      "descricao": "12% OFF em produtos Intel com o cupom INTELNOEL",
-      "regras": "..",
-      "inicio": "2026-12-15T03:00:00+00:00",
-      "fim": "2026-12-19T02:59:59+00:00",
-      "cupom": "INTELNOEL",
-      "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FINTELNOEL"
-    },
-    {
-      "id": 4209916,
-      "tipo": "cupom",
-      "titulo": "12% OFF em produtos AMD com o cupom AMDNATALINO",
-      "descricao": "12% OFF em produtos AMD com o cupom AMDNATALINO",
-      "regras": "..",
-      "inicio": "2026-12-15T03:00:00+00:00",
-      "fim": "2026-12-19T02:59:59+00:00",
-      "cupom": "AMDNATALINO",
-      "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FAMDNATALINO"
-    },
-    {
-      "id": 4209904,
-      "tipo": "cupom",
-      "titulo": "7% OFF em produtos selecionados com o cupom ACHADINHO",
-      "descricao": "7% OFF em produtos selecionados com o cupom ACHADINHO",
-      "regras": "..",
-      "inicio": "2026-12-15T03:00:00+00:00",
-      "fim": "2026-12-19T02:59:59+00:00",
-      "cupom": "ACHADINHO",
-      "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FACHADINHO"
-    },
     {
       "id": 4210000,
       "tipo": "cupom",
