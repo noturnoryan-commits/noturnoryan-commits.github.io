@@ -1,21 +1,9 @@
 {
   "loja": "KaBuM!",
   "fonte": "Awin Promotions API",
-  "atualizado": "2026-12-19T15:26:51.588Z",
-  "total": 23,
+  "atualizado": "2026-12-20T15:39:05.716Z",
+  "total": 22,
   "promocoes": [
-    {
-      "id": 4210000,
-      "tipo": "cupom",
-      "titulo": "40% OFF em produtos selecionados com o cupom PRECAO",
-      "descricao": "40% OFF em produtos selecionados com o cupom PRECAO",
-      "regras": "..",
-      "inicio": "2026-12-15T03:00:00+00:00",
-      "fim": "2026-12-20T13:00:00+00:00",
-      "cupom": "PRECAO",
-      "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FPRECAO"
-    },
     {
       "id": 4209994,
       "tipo": "cupom",
