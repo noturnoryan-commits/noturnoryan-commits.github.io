@@ -1,45 +1,9 @@
 {
   "loja": "KaBuM!",
   "fonte": "Awin Promotions API",
-  "atualizado": "2026-12-24T17:11:12.145Z",
-  "total": 24,
+  "atualizado": "2026-12-25T17:11:31.771Z",
+  "total": 21,
   "promocoes": [
-    {
-      "id": 4219599,
-      "tipo": "cupom",
-      "titulo": "8% OFF em iPhones selecionados usando o cupom IPHONE8OFF aproveite a oferta especial por tempo limitado",
-      "descricao": "8% OFF em iPhones selecionados usando o cupom IPHONE8OFF aproveite a oferta especial por tempo limitado",
-      "regras": "..",
-      "inicio": "2026-12-22T03:00:00+00:00",
-      "fim": "2026-12-24T18:00:00+00:00",
-      "cupom": "IPHONE8OFF",
-      "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FIPHONE8OFF"
-    },
-    {
-      "id": 4219594,
-      "tipo": "cupom",
-      "titulo": "5% OFF em itens selecionados usando o cupom MAGA5OFF aproveite a oferta especial por tempo limitado",
-      "descricao": "5% OFF em itens selecionados usando o cupom MAGA5OFF aproveite a oferta especial por tempo limitado",
-      "regras": "..",
-      "inicio": "2026-12-22T03:00:00+00:00",
-      "fim": "2026-12-24T20:00:00+00:00",
-      "cupom": "MAGA5OFF",
-      "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FMAGA5OFF"
-    },
-    {
-      "id": 4214198,
-      "tipo": "cupom",
-      "titulo": "8% OFF em produtos Edifier selecionados usando o cupom EDIFIER8OFF aproveite a oferta especial por tempo limitado",
-      "descricao": "8% OFF em produtos Edifier selecionados usando o cupom EDIFIER8OFF aproveite a oferta especial por tempo limitado",
-      "regras": "..",
-      "inicio": "2026-12-18T03:00:00+00:00",
-      "fim": "2026-12-25T13:00:00+00:00",
-      "cupom": "EDIFIER8OFF",
-      "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FEDIFIER8OFF"
-    },
     {
       "id": 4214201,
       "tipo": "cupom",
