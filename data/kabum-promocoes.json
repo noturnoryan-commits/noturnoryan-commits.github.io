@@ -1,21 +1,9 @@
 {
   "loja": "KaBuM!",
   "fonte": "Awin Promotions API",
-  "atualizado": "2026-12-25T17:11:31.771Z",
-  "total": 21,
+  "atualizado": "2026-12-26T16:15:02.078Z",
+  "total": 20,
   "promocoes": [
-    {
-      "id": 4214201,
-      "tipo": "cupom",
-      "titulo": "10% OFF em produtos Elgato selecionados usando o cupom ELGATO10 aproveite a oferta especial por tempo limitado",
-      "descricao": "10% OFF em produtos Elgato selecionados usando o cupom ELGATO10 aproveite a oferta especial por tempo limitado",
-      "regras": "..",
-      "inicio": "2026-12-18T03:00:00+00:00",
-      "fim": "2026-12-26T02:59:00+00:00",
-      "cupom": "ELGATO10",
-      "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FELGATO10"
-    },
     {
       "id": 4219598,
       "tipo": "cupom",
