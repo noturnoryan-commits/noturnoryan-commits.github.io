@@ -1,45 +1,9 @@
 {
   "loja": "KaBuM!",
   "fonte": "Awin Promotions API",
-  "atualizado": "2026-12-30T22:17:56.080Z",
-  "total": 18,
+  "atualizado": "2026-12-31T17:49:17.067Z",
+  "total": 16,
   "promocoes": [
-    {
-      "id": 4216902,
-      "tipo": "cupom",
-      "titulo": "5% OFF com o cupom INSANOS",
-      "descricao": "5% OFF com o cupom INSANOS",
-      "regras": "..",
-      "inicio": "2026-12-21T03:00:00+00:00",
-      "fim": "2026-12-31T13:00:00+00:00",
-      "cupom": "INSANOS",
-      "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FINSANOS"
-    },
-    {
-      "id": 4210002,
-      "tipo": "cupom",
-      "titulo": "10% OFF em produtos selecionados com o cupom FICADEOLHO10",
-      "descricao": "10% OFF em produtos selecionados com o cupom FICADEOLHO10",
-      "regras": "..",
-      "inicio": "2026-12-15T03:00:00+00:00",
-      "fim": "2026-12-31T13:00:00+00:00",
-      "cupom": "FICADEOLHO10",
-      "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FFICADEOLHO10"
-    },
-    {
-      "id": 4209922,
-      "tipo": "cupom",
-      "titulo": "10% OFF em produtos selecionados com o cupom CONEC10",
-      "descricao": "10% OFF em produtos selecionados com o cupom CONEC10",
-      "regras": "..",
-      "inicio": "2026-12-15T03:00:00+00:00",
-      "fim": "2026-12-31T15:00:00+00:00",
-      "cupom": "CONEC10",
-      "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCONEC10"
-    },
     {
       "id": 4223950,
       "tipo": "cupom",
@@ -75,6 +39,18 @@
       "cupom": "CONFORTO10",
       "exclusivo": false,
       "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCONFORTO10"
+    },
+    {
+      "id": 4226494,
+      "tipo": "cupom",
+      "titulo": "10% OFF em itens selecionados",
+      "descricao": "10% OFF em itens selecionados",
+      "regras": "..",
+      "inicio": "2026-12-30T03:00:00+00:00",
+      "fim": "2027-01-01T02:59:59+00:00",
+      "cupom": "ENERGIA10",
+      "exclusivo": false,
+      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FCP1ENERGIA10"
     },
     {
       "id": 4225274,
