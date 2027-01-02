@@ -1,21 +1,9 @@
 {
   "loja": "KaBuM!",
   "fonte": "Awin Promotions API",
-  "atualizado": "2027-01-01T18:06:13.538Z",
-  "total": 9,
+  "atualizado": "2027-01-02T16:52:31.388Z",
+  "total": 8,
   "promocoes": [
-    {
-      "id": 4223688,
-      "tipo": "cupom",
-      "titulo": "5% OFF em itens selecionados usando o cupom TELINHA aproveite a oferta especial por tempo limitado",
-      "descricao": "5% OFF em itens selecionados usando o cupom TELINHA aproveite a oferta especial por tempo limitado",
-      "regras": "..",
-      "inicio": "2026-12-28T03:00:00+00:00",
-      "fim": "2027-01-02T13:00:00+00:00",
-      "cupom": "TELINHA",
-      "exclusivo": false,
-      "link": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3148451&ued=https%3A%2F%2Fwww.kabum.com.br%2Fpromocao%2FTELINHA"
-    },
     {
       "id": 4214199,
       "tipo": "cupom",
